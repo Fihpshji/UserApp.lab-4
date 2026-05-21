@@ -8,7 +8,7 @@ class UserRepositoryImpl : UserRepository {
 
     private val users = listOf(
         User(1, "Назар", "nazar@gmail.com"),
-        User(2, "коля", "kolya@gmail.com"),
+        User(2, "Коля", "kolya@gmail.com"),
         User(3, "Максим", "korotkyi@gmail.com")
     )
 
